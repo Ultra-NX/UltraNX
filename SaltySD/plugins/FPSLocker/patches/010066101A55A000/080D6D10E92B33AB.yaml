@@ -1,0 +1,19 @@
+# Little Nightmares III 1.2.2
+# BID: 080D6D10E92B33AB
+
+ALL_FPS:
+  # t.MaxFPS
+  -
+    type: evaluate_write
+    address: [MAIN, 0x7E8F808, 0]
+    value_type: float
+    value: [FPS_LOCK_TARGET, FPS_LOCK_TARGET]
+  # r.VSync
+  -
+    type: write
+    address: [MAIN, 0x7699210, 0]
+    value_type: uint32
+    value: [0, 0]
+  -
+    type: block
+    what: timing

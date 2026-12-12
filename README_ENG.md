@@ -6,7 +6,7 @@
 #
 ### Ultra is a feature-rich custom firmware for the Nintendo Switch, focused on overclocking and a smoother user experience.
 
-### [UltraNX 3.1|R3](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R3) Supports all HOS up to and including 23.5.0
+### [UltraNX 3.1|RC4](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R4) Supports all HOS up to and including 23.6.0
 
 
 
@@ -85,7 +85,7 @@
    * Other:
       * [FPSLocker Patches](https://github.com/masagrator/FPSLocker-Warehouse) - The FPSLocker patch pack lets you update all patches at once instead of downloading them one by one through the FPSLocker overlay. UltraNX always has the latest patches by default, so it's enough to update the CFW in a timely manner.
       * [DVR Patches](https://github.com/exelix11/dvr-patches) - SysDVR patches, work without the system module, activating background recording in games where it is initially prohibited.
-      * [LANywhere](https://github.com/SEc-123/lanywhere-selfhost) - An alternative to LAN Play, but without the need to run a host on a PC.
+      * [RoomCircuit](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost) - An alternative to LAN Play, but without the need to run a host on a PC.
       * [Mod Alchemist](https://github.com/ppkantorski/Alchemist) - A package for downloading, installing, and managing mods for games.
       * [sys-ftpd](https://github.com/ELY3M/sys-ftpd) - FTP server running in background. Older version: more stable, but consumes more memory.
       * [sys-ftp](https://github.com/ppkantorski/ftpsrv) - FTP server running in background. Newer version: consumes significantly less memory, but frequently drops the connection during periods of inactivity.

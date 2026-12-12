@@ -1,0 +1,25 @@
+# Minecraft Dungeons II 1.2.2.0
+# BID: 0BD4E23495671AF0
+
+ALL_FPS:
+  # r.DynamicRes.FrameTimeBudget
+  -
+    type: evaluate_write
+    address: [MAIN, 0xAF315C8, 0]
+    value_type: float
+    value: ["TruncDec(FRAMETIME_TARGET, 2)", "TruncDec(FRAMETIME_TARGET, 2)"]
+  # t.MaxFPS
+  -
+    type: evaluate_write
+    address: [MAIN, 0xAF82510, 0]
+    value_type: float
+    value: [FPS_LOCK_TARGET, FPS_LOCK_TARGET]
+  # r.VSync
+  -
+    type: write
+    address: [MAIN, 0x9F26310, 0]
+    value_type: uint32
+    value: [0, 0]
+  -
+    type: block
+    what: timing
