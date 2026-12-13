@@ -1,0 +1,10 @@
+# BioShock Remastered 2 1.0.3
+# BID: 2B903CFB3911A67D
+
+ALL_FPS:
+  # Dynamic resolution FPS factor
+  -
+    type: evaluate_write
+    address: [MAIN, 0x23834F8, 0]
+    value_type: float
+    value: FPS_TARGET

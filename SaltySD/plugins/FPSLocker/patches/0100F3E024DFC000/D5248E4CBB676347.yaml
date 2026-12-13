@@ -1,0 +1,17 @@
+# Another Eden Begins 1.1.5
+# BID: D5248E4CBB676347
+
+ALL_FPS:
+  # Vsync
+  # Ref: 01 00 00 00 89 88 88 3C
+  -
+    type: evaluate_write
+    address: [MAIN, 0xEBB4B08]
+    value_type: int32
+    value: VSYNC_TARGET
+  # FPS Lock
+  -
+    type: evaluate_write
+    address: [MAIN, 0xEBB4B0C]
+    value_type: float
+    value: "1 / FPS_LOCK_TARGET"

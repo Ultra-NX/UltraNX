@@ -8,7 +8,7 @@
 
 ### Ultra - это функциональная кастомная прошивка для Nintendo Switch, с акцентом на разгон и улучшение пользовательского опыта.
 
-### [UltraNX 3.1|RC4](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R4) Поддерживает все HOS до 23.6.0 включительно
+### [UltraNX 3.1|R4](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R4) Поддерживает все HOS до 23.6.0 включительно
 
 
 

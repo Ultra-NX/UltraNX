@@ -1,0 +1,11 @@
+# BioShock Infinite 1.0.3
+# BID: D970FE74DB19F121
+
+ALL_FPS:
+  # Dynamic resolution FPS factor (FPS_Target * 1.05)
+  ## REF: search for instrunction with 0x41fc0000
+  -
+    type: evaluate_write
+    address: [MAIN, 0x3042FA0, 0]
+    value_type: float
+    value: "FPS_TARGET * 1.05"

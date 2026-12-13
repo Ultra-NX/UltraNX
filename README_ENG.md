@@ -6,7 +6,7 @@
 #
 ### Ultra is a feature-rich custom firmware for the Nintendo Switch, focused on overclocking and a smoother user experience.
 
-### [UltraNX 3.1|RC4](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R4) Supports all HOS up to and including 23.6.0
+### [UltraNX 3.1|R4](https://github.com/Ultra-NX/UltraNX/releases/tag/3.1-R4) Supports all HOS up to and including 23.6.0
 
 
 
